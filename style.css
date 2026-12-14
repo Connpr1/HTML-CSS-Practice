@@ -1,0 +1,50 @@
+
+
+
+:root {
+    --bg:#276FBF;
+    --text:#F7F5FB;
+    --mauve:#F4442E;
+    --almond:#06A77D;
+}
+
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    margin:20px;
+    text-align: center;
+}
+
+h1{
+    background-color: var(--mauve);
+}
+
+p, ul, ol, table {
+    max-width: 600px;
+    margin: 0 auto 1em auto;
+    text-align: left;
+}
+
+table{
+    background-color: var(--almond);
+    color: var(--text);
+    width: 60%;
+}
+
+th, td {
+    color:steelblue;
+    border: 1px dotted springgreen;
+}
+
+a {
+    color:chartreuse
+}
+
+a:hover {
+    color:aliceblue
+}
+
+img {
+    width: 1100px;
+}
